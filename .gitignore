@@ -1,0 +1,34 @@
+# Secrets & Environment Variables / Biến môi trường & Khóa bảo mật
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*secret*
+*credential*
+!knowledge/**
+
+# Temporary, Scratch & Raw Data Exports / File tạm & Dữ liệu xuất thô
+tmp/
+temp/
+exports/
+downloads/
+scratch/
+*.xlsx
+*.xls
+*.csv
+*.parquet
+*.sqlite
+*.db
+
+# Local Python / Node / OS artifacts
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
