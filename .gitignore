@@ -8,7 +8,6 @@
 *.pfx
 *secret*
 *credential*
-!knowledge/**
 
 # Temporary, Scratch & Raw Data Exports / File tạm & Dữ liệu xuất thô
 tmp/
